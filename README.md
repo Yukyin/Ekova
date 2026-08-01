@@ -23,7 +23,7 @@ A representative sample of the DSD dataset (62 dialogue pairs across all five pe
 with Chinese–English parallel annotations) is available [here](https://huggingface.co/datasets/Yukyin/DeepSupport). The DSD dataset is shared across the DeepSupport and Ekova projects.
 
 ## Availability
-- Ekova Warm is best used with the fine-tuned LoRA adapter ([download here](https://huggingface.co/Yukyin/deepsupport-warm-lora-oss)). The model weights are shared with the DeepSupport project, which Ekova is built upon.
+- Ekova Warm is best used with [the fine-tuned LoRA adapter](https://huggingface.co/Yukyin/deepsupport-warm-lora-oss). The model weights are shared with the [DeepSupport project](https://github.com/Yukyin/DeepSupport), which Ekova is built upon.
 - Ekova Tsukkomi, Real, and Gonzo are highly dependent on their training data and are not open-sourced at this time.
 - Ekova Coach is a prompt-based method requiring no additional training.
 
