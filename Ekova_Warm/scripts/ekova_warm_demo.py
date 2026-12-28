@@ -883,7 +883,7 @@ def cli_loop(tok, model, args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True, help="Base HF model, e.g. Qwen/Qwen2.5-32B-Instruct")
+    ap.add_argument("--model", required=True, help="Base HF model, e.g. Qwen/Qwen3.5-27B")
     ap.add_argument("--lora", default="", help="Optional LoRA dir, e.g. outputs/warm_lora")
     ap.add_argument("--dtype", default="bfloat16", choices=["float16", "bfloat16", "float32"])
     ap.add_argument("--attn_implementation", default="sdpa",
@@ -931,7 +931,7 @@ module load mamba
 
 
 CUDA_VISIBLE_DEVICES=5 python scripts/ekova_warm_demo.py \
-  --model Qwen/Qwen2.5-32B-Instruct \
+  --model Qwen/Qwen3.5-27B \
   --lora [lora-adapter-path] \
   --save_json outputs/warm_chat_history.json \
   --enable_memory \

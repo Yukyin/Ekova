@@ -686,7 +686,7 @@ module load mamba
 
 
 CUDA_VISIBLE_DEVICES=2 python scripts/ekova_coach_demo.py \
-  --base_model Qwen/Qwen2.5-32B-Instruct \
+  --base_model Qwen/Qwen3.5-27B \
   --icl_file data/icl_synthetic.json \
   --save_dir outputs/coach_logs \
   --save_md \
