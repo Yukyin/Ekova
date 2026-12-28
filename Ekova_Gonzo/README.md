@@ -15,10 +15,8 @@ Ekova Gonzo provides high‑dimensional insight through wild analogies:
 
 
 
-## Dataset and Examples 📊
+## Dataset 📊
 - Gonzo's responses are highly dependent on its training data and private customization, so it cannot be open-sourced at this time. For a trial of the full version, please contact the author.
-
-- We provide some examples: see **[`EXAMPLES.md`](EXAMPLES.md)**. 
 
 
 

@@ -36,11 +36,9 @@ python ekova_coach_demo.py \
 
 
 
-## Dataset and Examples 📊
+## Dataset 📊
 - This OSS release ships with no historical dataset by default. 
 
 - The original internal version relied on private datasets which cannot be open-sourced at this time. For a trial of the original version, please contact the author.
-
-- We provide some comparative examples: see **[`EXAMPLES.md`](EXAMPLES.md)**. 
 
 

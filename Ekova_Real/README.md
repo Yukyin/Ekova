@@ -14,8 +14,6 @@ Ekova Real is a calibrated reality-check persona anchored in constraints and fac
 - ✅ Give a steady, protective reality check that keeps your dignity intact.  
 
 
-## Dataset and Examples 📊
+## Dataset 📊
 - Real's responses are highly dependent on its training data and private customization, so it cannot be open-sourced at this time. For a trial of the full version, please contact the author.
-
-- We provide some examples: see **[`EXAMPLES.md`](EXAMPLES.md)**. 
 

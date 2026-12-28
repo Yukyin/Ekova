@@ -34,11 +34,9 @@ python ekova_warm_demo.py \
 > An open LoRA adapter is recommended and available [here]([available upon acceptance]). You can also train your own LoRA with your own data.
 
 
-## Dataset and Examples 📊
+## Dataset 📊
 - This OSS release is intended to be used with a LoRA adapter trained on de-identified versions of the original data.
 
 - The original internal version relies on a private LoRA adapter trained on non-de-identified data and therefore cannot be open-sourced at this time. For a trial of the original version, please contact the author.
-
-- We provide comparative examples between the OSS release and the original internal version here: **[`EXAMPLES.md`](EXAMPLES.md)**. 
 
 

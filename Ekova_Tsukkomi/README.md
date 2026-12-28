@@ -14,8 +14,6 @@ Ekova Tsukkomi is a wry deadpan persona for venting and perspective:
 - 📝 Offer a quick reframing without forcing serious advice mode.  
 
 
-## Dataset and Examples 📊
+## Dataset 📊
 - Tsukkomi's responses are highly dependent on its training data and private customization, so it cannot be open-sourced at this time. For a trial of the full version, please contact the author.
-
-- We provide some examples: see **[`EXAMPLES.md`](EXAMPLES.md)**. 
 
